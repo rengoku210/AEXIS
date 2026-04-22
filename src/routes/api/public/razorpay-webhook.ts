@@ -11,7 +11,7 @@
  *   - HMAC SHA256 signature verified with timing-safe compare.
  *   - Idempotent — `payment_events.event_id` has a unique index; replays no-op.
  */
-import { createAPIFileRoute } from "@tanstack/react-start/api";
+import { createAPIFileRoute } from "@tanstack/start/api";
 import { createHmac, timingSafeEqual } from "crypto";
 import { supabaseAdmin } from "@/integrations/supabase/client.server";
 
